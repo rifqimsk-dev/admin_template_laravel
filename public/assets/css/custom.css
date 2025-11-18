@@ -1,0 +1,10 @@
+.pagination .page-item .page-link {
+    background-color: #fff;
+    color: #3c3d3d;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #9c2736; /* WARNA AKTIF → BIRU TOSCA */
+    border-color: #9c2736;
+    color: #fff;
+}
